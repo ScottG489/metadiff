@@ -1,4 +1,4 @@
-FROM eclipse-temurin:25@sha256:e787e08ef76f4c16866108cd7f9fcd96a68eef3ac6cc76866897d4d02d5a2262
+FROM eclipse-temurin:25@sha256:eb239215d8ac266fa3bee3a79b24274dcfb53ce7e762d24d2147685435b1aaec
 
 RUN mkdir /opt/metadiff/
 COPY build/install/metadiff /opt/metadiff/
